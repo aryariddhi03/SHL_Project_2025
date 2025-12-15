@@ -1,0 +1,26 @@
+{
+  "lgbm": {
+    "best_params": {
+      "n_estimators": 300,
+      "learning_rate": 0.1,
+      "num_leaves": 216,
+      "max_depth": 0,
+      "min_data_in_leaf": 24,
+      "feature_fraction": 0.923089363818803,
+      "bagging_fraction": 0.9112594845681553,
+      "lambda_l1": 0.1691474056296317,
+      "lambda_l2": 0.050269761741196906
+    },
+    "best_pearson": 0.09371664617771978
+  },
+  "rf": {
+    "best_params": {
+      "n_estimators": 200,
+      "max_depth": 18,
+      "min_samples_split": 8,
+      "min_samples_leaf": 3,
+      "max_features": "log2"
+    },
+    "best_pearson": 0.08637555959093372
+  }
+}

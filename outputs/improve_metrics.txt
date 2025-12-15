@@ -1,0 +1,19 @@
+Model CV Metrics (Pearson & RMSE)
+ridge: Pearson=0.1748, RMSE=0.7591
+ridge best_params: {'corr_select__k': 20, 'corr_select__threshold': 0.01, 'model__alpha': 50.0}
+ridge TrainPearson=0.2954, TrainRMSE=0.7359
+elasticnet: Pearson=0.1963, RMSE=0.7541
+elasticnet best_params: {'corr_select__k': 20, 'corr_select__threshold': 0.01, 'model__alpha': 0.01, 'model__l1_ratio': 0.5}
+elasticnet TrainPearson=0.2892, TrainRMSE=0.7381
+rf: Pearson=0.1460, RMSE=0.7638
+rf best_params: {'corr_select__k': 100, 'corr_select__threshold': 0.01, 'model__max_depth': 18, 'model__max_features': 'log2', 'model__min_samples_leaf': 3, 'model__min_samples_split': 8, 'model__n_estimators': 200}
+rf TrainPearson=0.9433, TrainRMSE=0.4437
+lgbm: Pearson=0.1396, RMSE=0.8068
+lgbm best_params: {'corr_select__k': 50, 'corr_select__threshold': 0.01, 'model__learning_rate': 0.1, 'model__max_depth': 0, 'model__n_estimators': 300, 'model__num_leaves': 216}
+lgbm TrainPearson=0.9993, TrainRMSE=0.0289
+
+Ensemble Weights:
+ridge: 0.2694
+elasticnet: 0.3046
+rf: 0.2236
+lgbm: 0.2024

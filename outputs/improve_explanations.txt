@@ -1,0 +1,9 @@
+Why each step helps improve generalization:
+- Data cleaning/imputation: removes corrupt or missing values that can bias models.
+- Percentile capping: reduces the influence of extreme outliers which can destabilize models.
+- Correlation-based feature selection: removes noisy features and focuses models on informative signals, reducing overfitting.
+- Robust scaling: reduces effect of outliers and places features on comparable scale for regularized models.
+- Target transformation: reduces skew to make regression targets more Gaussian-like, often improving linear models and stability.
+- Cross-validation: ensures model generalization is measured reliably and prevents leakage.
+- Regularized models & GBM: models with regularization constrain learned weights and reduce variance.
+- Weighted ensemble: combines strengths of several models and reduces variance in final predictions.
